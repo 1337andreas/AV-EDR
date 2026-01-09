@@ -8,6 +8,7 @@ Although the test signature is well-known and harmless, I take no responsibility
 
 
 HOW TO USE:
+
 -Make sure you don't have AV-TEST.txt
 
 -Run the script
